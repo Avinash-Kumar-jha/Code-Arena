@@ -14,7 +14,7 @@ const cors = require('cors')
 // console.log("Hello")
 
 app.use(cors({
-    origin: 'https://shimmering-entremet-2e00bf.netlify.app/signup',
+    origin: 'http://localhost:5173',
     credentials: true 
 }))
 

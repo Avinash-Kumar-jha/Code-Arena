@@ -4,8 +4,8 @@ const redisClient = createClient({
     username: 'default',
     password: process.env.REDIS_PASS,
     socket: {
-       host:'redis-10281.c270.us-east-1-3.ec2.redns.redis-cloud.com',
-        port: 10281
+       host: 'redis-17521.c256.us-east-1-2.ec2.cloud.redislabs.com',
+        port: 17521
     }
 });
 
